@@ -3,32 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contatos</title>
-    <link rel="Stylesheet" href="./style.css">
+    <title>Exercício de Revisão - Loja de Consoles</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
+    <header> <!-- Cabeçalho -->
         <h1>Minha Loja de Filmes</h1>
         <nav>
-            <a href="./index.html">Página Inicial</a>
-            <a href="./contato.html">Contato</a>
+            <a href="index.html">Página inicial</a> |
+            <a href="contato.html">Contato</a>
         </nav>
     </header>
-    <header>
-        <h1 id="titulo">Fale Conosco</h1>
-        <nav></nav>
-    </header>
-    <p></p>
-    <form action="" method="post">
-        <label for="inome">Nome:</label>
-        <input type="text" name="" id="" required placeholder="Digite seu nome">
 
-    </form>
-    <form action="" method="post">
-        <label for="inome">Email:</label>
-        <input type="text" name="" id="" required placeholder="Digite seu email">
-    </form>
-    <form action="" method="post">
-        <label for="inome">Assunto:</label>
-        <input type="text" name="" id="" required placeholder="Digite o assunto">
-    </form>
+    <main> <!-- Conteúdo principal -->
+        <section id="secao_form"> <!-- Seção com um formulário de contato -->
+            <h2 class="m">Fale conosco</h2>
+            <p>Tem alguma dúvida, sugestão ou problema com sua compra? Preencha o formulário abaixo e entraremos em contato:</p>
+
+            <form action="" method="post"> <!-- Formulário de contato -->
+                <p>
+                    <label for="nome">Nome:</label>
+                    <br>
+                    <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
+                </p>
+
+                <p>
+                    <label for="email">E-mail:</label>
+                    <br>
+                    <input type="email" name="email" id="email" placeholder="Digite seu e-mail">
+                </p>
+
+                <p>
+                    <label for="assunto">Assunto:</label>
+                    <br>
+                    <input type="text" name="assunto" id="assunto" placeholder="Digite o assunto">
+                </p>
+
+                <p>
+                    <label for="mensagem">Mensagem:</label>
+                    <br>
+                    <textarea name="mensagem" id="mensagem" rows="10" placeholder="Digite sua mensagem..."></textarea>
+                </p>
+
+                <p>
+                    <input type="submit" id="enviar">
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer> <!-- Rodapé -->
+        <p>&copy 2025 - Loja de Filmes Todos os Direitos Reservados.</p>
+    </footer>
+</body>
+</html>
